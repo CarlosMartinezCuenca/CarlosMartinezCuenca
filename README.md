@@ -1,19 +1,18 @@
-# Carlos Martínez Cuenca
-
+## Carlos Martínez Cuenca
+ 
 MSc student in Artificial Intelligence at Comillas ICAI (Madrid), with a BSc in Mathematical Engineering and AI.
 I'm interested in the mathematics behind AI and in making AI genuinely trustworthy: explainability, geometric and topological methods for ML, and generative models. Robotics is where I have applied most of this so far.
-
+ 
 ### Research
 - **FOCI: Trajectory Optimization on Gaussian Splats for Gaussian Robots** (equal-contribution author, with ETH Zürich RSL). Under review at IEEE RA-L.
-  [Paper](https://arxiv.org/abs/2611.33380) · [Code](https://github.com/leggedrobotics/foci) · [Video](https://youtu.be/H8clpnsGk8s). 
-  My part: extending FOCI to arbitrary robot geometries (manipulators, UAVs), with custom GPU kernels in NVIDIA Warp.
+  [Paper](https://arxiv.org/abs/2611.33380) · [Code](https://github.com/leggedrobotics/foci) · [Video](https://youtu.be/H8clpnsGk8s)
+  My part: extending FOCI to arbitrary robot morphologies and dynamic environments, with custom GPU kernels in NVIDIA Warp.
 - **LocalGAM**: local post-hoc explanations by fitting a GAM to the model's gradients (manuscript in preparation).
-- **MSc thesis** (in progress): persistent homology on 3D Gaussian Splats.
 - Research collaborator at the [TRAIL Lab](https://www.linkedin.com/company/trustworthy-robotics-and-ai-lab-trail/) (trustworthy AI for autonomous robots and multi-agent systems).
-
+ 
 ### Projects
-- [1010RL](https://github.com/CarlosMartinezCuenca/1010RL): Gymnasium environment for the puzzle 1010!, benchmarking DQN, tabular Q-learning and afterstate TD learning.
-- [KnightSight](https://github.com/sjrom47/KnightSight): chess move detection from video with OpenCV (co-developed).
+- [1010RL](https://github.com/CarlosMartinezCuenca/1010RL): RL agent for the puzzle 1010! that explains its own moves. An afterstate TD agent with an n-tuple network survives the full 1,000-piece game in 90% of runs (7.7× a heuristic baseline), and its additive value function decomposes exactly into per-tuple contributions.
+- [KnightSight](https://github.com/sjrom47/KnightSight): chess move detection from video with OpenCV (co-developed)
 
 
 ## Tools
